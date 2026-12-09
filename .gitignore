@@ -1,0 +1,22 @@
+# Python and Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments and editor settings
+.venv/
+.vscode/
+.DS_Store
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# ESS data - pending licence verification
+data/raw/
+data/processed/
+data/documentation/*.html
+ 

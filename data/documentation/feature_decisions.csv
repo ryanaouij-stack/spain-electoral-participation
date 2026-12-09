@@ -1,0 +1,375 @@
+variable,feature_family,review_decision,review_reason
+nwspol,Media and internet use,Not retained,Media exposure and internet use are behavioral extensions outside the planned demographic and institutional-trust comparison.
+netusoft,Media and internet use,Not retained,Media exposure and internet use are behavioral extensions outside the planned demographic and institutional-trust comparison.
+netustm,Media and internet use,Not retained,Media exposure and internet use are behavioral extensions outside the planned demographic and institutional-trust comparison.
+ppltrst,General social trust,Reserve,Potential social-capital indicators; not included in the core plan to keep the institutional-trust block conceptually distinct.
+pplfair,General social trust,Reserve,Potential social-capital indicators; not included in the core plan to keep the institutional-trust block conceptually distinct.
+pplhlp,General social trust,Reserve,Potential social-capital indicators; not included in the core plan to keep the institutional-trust block conceptually distinct.
+polintr,Political interest,Candidate - Model D addition,"Secondary extension measuring interest in politics, observed after the election."
+psppsgva,Political attitudes and institutional trust,Not retained,Broader political attitudes not included in the predefined interest and institutional-trust block.
+actrolga,Political attitudes and institutional trust,Not retained,Broader political attitudes not included in the predefined interest and institutional-trust block.
+psppipla,Political attitudes and institutional trust,Not retained,Broader political attitudes not included in the predefined interest and institutional-trust block.
+cptppola,Political attitudes and institutional trust,Not retained,Broader political attitudes not included in the predefined interest and institutional-trust block.
+trstprl,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstlgl,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstplc,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstplt,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstprt,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstep,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+trstun,Institutional trust,Candidate - Model D addition,"Coherent institutional-trust block; compare original measures with PCA representation, with preprocessing fitted on training data."
+prtdgcl,Party attachment,Excluded - scope,Conditional party attachment is outside the selected political-attitude block and may encode closely related partisan engagement.
+lrscale,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stflife,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stfeco,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stfgov,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stfdem,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stfedu,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+stfhlth,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+gincdif,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+freehms,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+hmsfmlsh,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+hmsacld,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+euftf,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+lrnobed,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+loylead,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+imsmetn,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+imdfetn,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+impcntr,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+imbgeco,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+imueclt,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+imwbcnt,Political and social attitudes,Not retained,"Ideology, policy preferences and satisfaction measures are outside the limited interest/trust extension."
+happy,"Well-being, social contact and health",Not retained,"Well-being, social contacts and health could be studied separately, but are outside the compact primary demographic specification."
+sclmeet,Social contact and health,Reserve,Plausible alternative characteristics for future sensitivity or extensions; not selected for the prespecified core feature set.
+inprdsc,Social contact and health,Reserve,Plausible alternative characteristics for future sensitivity or extensions; not selected for the prespecified core feature set.
+sclact,Social contact and health,Reserve,Plausible alternative characteristics for future sensitivity or extensions; not selected for the prespecified core feature set.
+crmvct,"Well-being, social contact and health",Not retained,"Well-being, social contacts and health could be studied separately, but are outside the compact primary demographic specification."
+aesfdrk,"Well-being, social contact and health",Not retained,"Well-being, social contacts and health could be studied separately, but are outside the compact primary demographic specification."
+health,Social contact and health,Reserve,Plausible alternative characteristics for future sensitivity or extensions; not selected for the prespecified core feature set.
+hlthhmp,Social contact and health,Reserve,Plausible alternative characteristics for future sensitivity or extensions; not selected for the prespecified core feature set.
+atchctr,Territorial attachment,Not retained,Subjective attachment is distinct from geographic residence and not part of the planned attitude extension.
+atcherp,Territorial attachment,Not retained,Subjective attachment is distinct from geographic residence and not part of the planned attitude extension.
+rlgblg,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+rlgdnm,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+rlgblge,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+rlgdnme,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+rlgdgr,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+rlgatnd,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+pray,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrgrp,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrrce,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrntn,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrrlg,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrlng,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscretn,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrage,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrgnd,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrsex,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrdsb,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscroth,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrref,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+dscrnap,Religion and discrimination,Not retained,Detailed religion and discrimination measures are outside the predefined feature blocks; omission does not imply no association.
+brncntr,Birthplace,Candidate - Model B addition,Adds a compact birthplace indicator among the retained citizens; not equivalent to citizenship.
+cntbrthd,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+livecnta,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+lnghom1,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+lnghom2,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+feethngr,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+facntr,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+fbrncntc,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+mocntr,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+mbrncntc,Migration and family origin,Not retained,"Detailed origin, language and migration histories add categories or conditional information beyond the planned simple birthplace indicator."
+ccnthum,"Climate, EU preference and agency",Not retained,Specific policy attitudes and subjective control are outside the predefined feature blocks.
+ccrdprs,"Climate, EU preference and agency",Not retained,Specific policy attitudes and subjective control are outside the predefined feature blocks.
+wrclmch,"Climate, EU preference and agency",Not retained,Specific policy attitudes and subjective control are outside the predefined feature blocks.
+vteurmmb,"Climate, EU preference and agency",Not retained,Specific policy attitudes and subjective control are outside the predefined feature blocks.
+ctrlife,"Climate, EU preference and agency",Not retained,Specific policy attitudes and subjective control are outside the predefined feature blocks.
+etfruit,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+eatveg,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+dosprt,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+cgtsmok,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+alcfreq,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+alcwkdy,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+alcwknd,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+icgndra,Interview metadata,Excluded - technical,Interviewer-recorded gender duplicates respondent gender; use the selected respondent gender measure instead.
+alcbnge,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+height,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+weighta,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+dshltgp,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+dshltms,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+dshltnt,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+dshltdk,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrun,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnp,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnt,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtroc,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnl,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrwl,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnaa,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtroth,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnap,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrref,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+medtrnu,Health and lifestyle,Not retained,"Detailed health, lifestyle and medical-access measures are outside the compact research scope."
+hlpfmly,Informal care,Not retained,Caregiving is a plausible social characteristic but not part of the predefined demographic expansion.
+hlpfmhr,Informal care,Not retained,Caregiving is a plausible social characteristic but not part of the predefined demographic expansion.
+trhltacu,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltacp,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltcm,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltch,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltos,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltho,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltht,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhlthy,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltmt,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltpt,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltre,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltsh,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltnt,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltref,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+trhltdk,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+fltdpr,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+flteeff,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+slprl,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+wrhpp,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+fltlnl,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+enjlf,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+fltsd,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+cldgng,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprhc,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprhb,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprbp,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltpral,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprbn,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprpa,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprpf,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprsd,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprsc,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprsh,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprdi,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprnt,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprref,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphhc,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphhb,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphbp,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphal,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphbn,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphpa,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphpf,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphsd,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphsc,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphsh,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphdi,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphnt,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphnap,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphref,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltphdk,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+hltprca,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+cancfre,Health and well-being,Not retained,"Detailed treatments, symptoms and health conditions are outside the predefined feature blocks."
+cnfpplh,Childhood household circumstances,Reserve,Plausible socioeconomic background measures; not retained in the compact main specification.
+fnsdfml,Childhood household circumstances,Reserve,Plausible socioeconomic background measures; not retained in the compact main specification.
+jbexpvi,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpti,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpml,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpmc,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpnt,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpnap,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpref,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexpdk,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexevl,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexevh,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexevc,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexera,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexecp,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexebs,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexent,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexenap,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexeref,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+jbexedk,Occupational exposures,Not retained,Detailed job-specific exposures are outside the planned measure of main activity and may be conditional on work history.
+nobingnd,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+likrisk,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+liklead,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+sothnds,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+actcomp,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+mascfel,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+femifel,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+impbemw,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trmedmw,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trwrkmw,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trplcmw,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trmdcnt,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trwkcnt,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+trplcnt,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqwrkbg,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqpolbg,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqmgmbg,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqpaybg,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqparep,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+eqparlv,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+freinsw,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+fineqpy,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+wsekpwr,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+weasoff,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+wlespdm,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+wexashr,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+wprtbym,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+wbrgwrm,Gender identity and gender-related attitudes,Not retained,"Detailed identity, experiences and attitudes are outside the selected compact demographic and trust blocks."
+hhmmb,Household size,Candidate - Model B addition,Captures household composition with a compact count.
+gndr,Gender,Candidate - Model B addition,Adds a basic demographic dimension to the initial model.
+gndr2,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr3,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr4,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr5,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr6,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr7,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr8,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr9,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+gndr10,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+agea,Age,Candidate - Model A,Life-cycle characteristic; use valid recorded age and check nonlinear specification.
+agegroup,Age,Excluded - alternative encoding,Use agea as the primary age measure; derive age groups only for descriptive analyses or justified transformations.
+yrbrn2,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn3,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn4,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn5,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn6,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn7,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn8,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn9,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+yrbrn10,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa2,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa3,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa4,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa5,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa6,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa7,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa8,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa9,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshipa10,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+rshpsts,Family status,Excluded - alternative encoding,Use maritalb as the primary marital-status measure rather than combining overlapping or conditional relationship measures.
+lvgptnea,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+dvrcdeva,Household and personal demographics,Not retained,Detailed household composition and relationship histories are not included in the compact demographic expansion.
+marsts,Family status,Excluded - alternative encoding,Use maritalb as the primary marital-status measure rather than combining overlapping or conditional relationship measures.
+maritalb,Family status,Candidate - Model B addition,Adds household life-cycle information using post-coded legal marital status.
+chldhhe,Family circumstances,Reserve,Potential family-background indicator; household size and marital status are the planned family dimensions.
+domicil,Residence type,Candidate - Model A,Urban/rural context and planned age-by-residence interaction.
+paccmoro,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccdwlr,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+pacclift,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccnbsh,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccocrw,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccxhoc,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccnois,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccinro,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccnt,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccref,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+paccdk,Housing conditions,Not retained,Detailed housing issues are outside the compact geographic and economic feature blocks.
+edulvlb,Education,Excluded - alternative encoding,Use eisced as the harmonised education measure rather than include overlapping measures of education.
+eisced,Education,Candidate - Model A,Harmonised educational attainment; avoids duplicate measures.
+edlvies,Education,Excluded - alternative encoding,Use eisced as the harmonised education measure rather than include overlapping measures of education.
+eduyrs,Education,Reserve,Alternative continuous education measure for a sensitivity analysis; not included alongside eisced by default.
+pdwrk,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+edctn,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+uempla,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+uempli,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+dsbld,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+rtrd,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+hswrk,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+dngoth,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+dngref,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+dngdk,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+mainact,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+mnactic,Main activity,Candidate - Model A,"Primary current activity captures work, study and retirement status."
+crpdwk,Current activity,Excluded - alternative encoding,Use mnactic as the main activity measure rather than overlapping activity indicators and control questions.
+pdjobev,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+pdjobyr,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+emplrel,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+emplno,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+wrkctra,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+estsz,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+jbspv,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+njbspv,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+wkdcorga,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+iorgact,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+wkhct,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+wkhtot,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+nacer2,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+tporgwk,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+isco08,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+wrkac6m,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+uemp3m,Employment history,Reserve,Potential socioeconomic history measures; the primary model uses current main activity.
+uemp12m,Employment history,Reserve,Potential socioeconomic history measures; the primary model uses current main activity.
+uemp5yr,Employment history,Reserve,Potential socioeconomic history measures; the primary model uses current main activity.
+mbtru,Employment and occupation,Not retained,Detailed occupation and employment history add conditional or high-cardinality information beyond the main activity measure.
+hincsrca,Household economic circumstances,Not retained,The main income level and subjective financial strain are preferred over additional overlapping income-source detail.
+hinctnta,Household income,Candidate - Model A,Household income decile captures economic resources; retain a missing category and assess sensitivity.
+hincfel,Financial strain,Candidate - Model B addition,Adds perceived economic circumstances beyond income deciles.
+edulvlpb,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+eiscedp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+edlvphes,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+pdwrkp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+edctnp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+uemplap,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+uemplip,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+dsbldp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+rtrdp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+hswrkp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+dngothp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+dngnapp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+dngrefp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+dngnap,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+mnactp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+crpdwkp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+isco08p,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+emprelp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+wkhtotp,Partner's socioeconomic circumstances,Not retained,Partner-specific variables are often conditional on partnership and are beyond the respondent-level core specification.
+edulvlfb,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+eiscedf,Parental education,Reserve,Potential indicators of social origin; not included in the core specification.
+edlvfges,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+emprf14,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+occf14b,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+edulvlmb,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+eiscedm,Parental education,Reserve,Potential indicators of social origin; not included in the core specification.
+edlvmges,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+emprm14,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+occm14b,Parental socioeconomic background,Not retained,Detailed parental education and employment are beyond the compact primary model.
+atncrse,Continuing education,Not retained,Recent training activity is outside the primary education measure.
+anctrya1,Ancestry,Not retained,Detailed ancestry introduces high-cardinality categories beyond the planned birthplace indicator.
+anctrya2,Ancestry,Not retained,Detailed ancestry introduces high-cardinality categories beyond the planned birthplace indicator.
+region,Geography,Candidate - Model B addition,Addresses geographic differences; verify and aggregate NUTS codes.
+ipcrtiva,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impricha,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipeqopta,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipshabta,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impsafea,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impdiffa,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipfrulea,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipudrsta,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipmodsta,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipgdtima,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impfreea,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+iphlppla,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipsucesa,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipstrgva,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipadvnta,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+ipbhprpa,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+iprspota,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+iplylfra,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impenva,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+imptrada,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+impfuna,Personal values,Not retained,Broad human-value scales are outside the predefined demographic and institutional-trust blocks.
+inwds,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+ainws,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+ainwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+binwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+cinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+dinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+einwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+finwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+hinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+iinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+kinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+inwde,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+jinws,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+jinwe,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+inwtm,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+prob,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+stratum,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."
+psu,Survey administration and design,Excluded - technical,"Interview timestamps, duration and sampling-design variables are not individual explanatory features; retain design fields separately if needed for methodology."

@@ -358,3 +358,134 @@ def build_interaction_preprocessor(
 
     return preprocessor
 
+
+from sklearn.decomposition import PCA
+
+
+def build_pca_preprocessor(
+    features,
+    variance_target=0.80,
+    quadratic=True,
+    age_residence=False,
+    age_education=False,
+    trust_indicators=False
+):
+    """Construct a preprocessor with PCA on trust variables."""
+
+    trust = [
+        f for f in features
+        if f in TRUST_FEATURES
+    ]
+
+    remaining_features = [
+        f for f in features
+        if f not in TRUST_FEATURES
+    ]
+
+    assert len(trust) == len(TRUST_FEATURES)
+
+    assert 0 < variance_target < 1
+
+    # Preserve the selected demographic specification
+    preprocessor = build_interaction_preprocessor(
+        remaining_features,
+        quadratic=quadratic,
+        age_residence=age_residence,
+        age_education=age_education,
+        trust_indicators=False
+    )
+
+    # Reduce institutional trust dimensionality
+    trust_pipeline = Pipeline([
+        ("imputer", SimpleImputer(strategy="median")),
+        ("scaler", StandardScaler()),
+        ("pca", PCA(
+            n_components=variance_target,
+            svd_solver="full",
+            whiten=False
+        ))
+    ])
+
+    preprocessor.transformers.append(
+        ("trust_pca", trust_pipeline, trust)
+    )
+
+    # Preserve missingness indicators if selected
+    if trust_indicators:
+
+        preprocessor.transformers.append(
+            ("trust_missing",
+             MissingIndicator(features="all"),
+             trust)
+        )
+
+    return preprocessor
+
+
+def build_tree_preprocessor(features):
+    """Construct preprocessing for decision tree models."""
+
+    numeric = [
+        f for f in features
+        if f in NUMERIC_FEATURES + TRUST_FEATURES
+    ]
+
+    binary = [
+        f for f in features
+        if f in BINARY_FEATURES
+    ]
+
+    categorical = [
+        f for f in features
+        if f in CATEGORICAL_FEATURES
+    ]
+
+    assert set(features) == set(
+        numeric + binary + categorical
+    ), "Unclassified predictor detected."
+
+    transformers = []
+
+    # Impute numerical predictors without scaling
+    if numeric:
+
+        transformers.append((
+            "numeric",
+            SimpleImputer(strategy="median"),
+            numeric
+        ))
+
+    # Impute binary predictors
+    if binary:
+
+        transformers.append((
+            "binary",
+            SimpleImputer(strategy="most_frequent"),
+            binary
+        ))
+
+    # Preserve all categorical levels
+    if categorical:
+
+        categorical_pipeline = Pipeline([
+            ("imputer", SimpleImputer(
+                strategy="most_frequent"
+            )),
+            ("encoder", OneHotEncoder(
+                drop=None,
+                handle_unknown="ignore"
+            ))
+        ])
+
+        transformers.append((
+            "categorical",
+            categorical_pipeline,
+            categorical
+        ))
+
+    return ColumnTransformer(
+        transformers=transformers,
+        remainder="drop",
+        sparse_threshold=0.0
+    )
+

@@ -15,8 +15,15 @@ __pycache__/
 *.pem
 *.key
 
-# ESS data - pending licence verification
-data/raw/
+# Data
+data/raw/*
+!data/raw/ESS11e04_2-subset.csv
 data/processed/
 data/documentation/*.html
- 
+!data/documentation/ESS11e04_2_codebook.html
+
+# Generated outputs
+figures/*
+!figures/report/
+results/*
+!results/report_tables/

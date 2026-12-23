@@ -1,0 +1,27 @@
+sample,variable,group,n_respondents,n_voters,n_nonvoters,nonvoter_share,false_negative_rate,recall,sufficient_nonvoters
+Training OOF,age_group,30-44,257,204,53,0.2062256809338521,0.3924528301886792,0.6075471698113208,True
+Training OOF,age_group,45-59,357,307,50,0.1400560224089636,0.5760000000000001,0.4239999999999999,True
+Training OOF,age_group,60+,472,408,64,0.135593220338983,0.4859375,0.5140625,True
+Training OOF,age_group,Under 30,146,107,39,0.2671232876712329,0.1794871794871795,0.8205128205128205,True
+Training OOF,education_group,High,485,422,63,0.1298969072164948,0.5412698412698413,0.4587301587301586,True
+Training OOF,education_group,Low,542,430,112,0.2066420664206642,0.3687499999999999,0.6312500000000001,True
+Training OOF,education_group,Medium,202,172,30,0.1485148514851485,0.3766666666666667,0.6233333333333333,True
+Training OOF,education_group,Missing,3,2,1,0.3333333333333333,,,False
+Training OOF,marital_group,Married or civil union,669,596,73,0.109118086696562,0.5753424657534246,0.4246575342465754,True
+Training OOF,marital_group,Missing,5,2,3,0.6,,,False
+Training OOF,marital_group,Never married,373,282,91,0.2439678284182305,0.3087912087912087,0.6912087912087912,True
+Training OOF,marital_group,Separated or divorced,99,77,22,0.2222222222222222,0.4409090909090908,0.5590909090909091,True
+Training OOF,marital_group,Widowed,86,69,17,0.1976744186046511,0.3470588235294118,0.6529411764705881,True
+Independent test,age_group,30-44,59,45,14,0.2372881355932203,0.2142857142857142,0.7857142857142857,True
+Independent test,age_group,45-59,94,84,10,0.1063829787234042,0.5,0.5,True
+Independent test,age_group,60+,112,100,12,0.1071428571428571,0.3333333333333333,0.6666666666666667,True
+Independent test,age_group,Under 30,43,27,16,0.3720930232558139,0.0625,0.9375,True
+Independent test,education_group,High,133,116,17,0.1278195488721804,0.4117647058823529,0.5882352941176471,True
+Independent test,education_group,Low,125,98,27,0.216,0.1481481481481481,0.8518518518518519,True
+Independent test,education_group,Medium,49,41,8,0.1632653061224489,,,False
+Independent test,education_group,Missing,1,1,0,0.0,,,False
+Independent test,marital_group,Married or civil union,163,144,19,0.1165644171779141,0.4736842105263157,0.5263157894736843,True
+Independent test,marital_group,Missing,1,1,0,0.0,,,False
+Independent test,marital_group,Never married,98,74,24,0.2448979591836734,0.125,0.875,True
+Independent test,marital_group,Separated or divorced,25,20,5,0.2,,,False
+Independent test,marital_group,Widowed,21,17,4,0.1904761904761904,,,False

@@ -1,0 +1,6 @@
+Model,Predictor scope,Method,Parameters,Decision threshold
+Model A,Core socio-demographic characteristics,L2 logistic regression,C = 0.01,0.1838365495846449
+Model C1,Extended demographics and quadratic age,L2 logistic regression,C = 0.1,0.1434416130630585
+Model D,"C1, political interest and seven trust variables",L2 logistic regression,C = 0.1,0.2121347454090181
+Model D-PCA,"C1, political interest and trust components",PCA and L2 logistic regression,C = 0.1; PCA variance criterion = 80%,0.1980008382537142
+Decision Tree,Extended socio-demographic characteristics,Classification tree,Depth = 2; Minimum leaf size = 40,0.1484375

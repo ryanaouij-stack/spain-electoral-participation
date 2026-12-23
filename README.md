@@ -80,6 +80,15 @@ report tables matched their reference values within numerical
 tolerances, and all thirteen expected graphical files
 were regenerated.
 
+## Unit Tests
+
+Run the six synthetic-data tests:
+
+    python -m unittest discover -s tests -v
+
+The tests cover preprocessing, PCA and nested cross-validation
+without accessing the independent ESS test sample.
+
 ## Data Source
 
 European Social Survey (ESS ERIC), Round 11,

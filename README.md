@@ -22,10 +22,13 @@ causal effects.
 The project was developed and tested in Nuvolos using
 Python 3.12.12.
 
-Install the required packages:
+From the repository root, create an isolated environment:
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
+python -m ipykernel install --sys-prefix --name ess-spain
 ```
 
 No GPU or additional computing resources are required.
@@ -53,11 +56,11 @@ mkdir -p data/processed results figures
 EXECUTED_DIR=$(mktemp -d)
 
 for notebook in code/[0-9][0-9]_*.ipynb; do
-    jupyter nbconvert \
+    python -m nbconvert \
         --to notebook \
         --execute \
         --ExecutePreprocessor.timeout=-1 \
-        --ExecutePreprocessor.kernel_name=python3 \
+        --ExecutePreprocessor.kernel_name=ess-spain \
         --output-dir="$EXECUTED_DIR" \
         "$notebook" || exit 1
 done
@@ -79,6 +82,13 @@ All seven notebooks executed successfully. All fourteen
 report tables matched their reference values within numerical
 tolerances, and all thirteen expected graphical files
 were regenerated.
+
+The procedure was repeated successfully in a newly created
+Python 3.12.12 virtual environment, with dependencies installed
+from requirements.txt and an isolated Jupyter kernel.
+All six unit tests also passed, and pip check reported no
+dependency conflicts. Numerical agreement was verified using
+relative and absolute tolerances of 1e-8 and 1e-10.
 
 ## Unit Tests
 

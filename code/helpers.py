@@ -1,3 +1,6 @@
+# AI-assisted implementation: ChatGPT (OpenAI)
+# Drafting and refactoring of reusable preprocessing functions.
+
 
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline

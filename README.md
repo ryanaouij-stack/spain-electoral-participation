@@ -70,17 +70,17 @@ The expected total runtime is approximately seven minutes
 in the provided Nuvolos environment.
 
 Generated files include the analytical datasets, model
-comparisons, robustness results, seven report figures
-and fourteen report tables.
+comparisons, robustness results, eight report figures
+and fifteen report tables.
 
 ## Reproducibility Verification
 
 The complete analysis was rerun from a fresh GitHub clone
-in Nuvolos on 23 December 2026.
+in Nuvolos on 24 December 2026.
 
-All seven notebooks executed successfully. All fourteen
+All seven notebooks executed successfully. All fifteen
 report tables matched their reference values within numerical
-tolerances, and all thirteen expected graphical files
+tolerances, and all fifteen expected graphical files
 were regenerated.
 
 The procedure was repeated successfully in a newly created

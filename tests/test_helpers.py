@@ -1,5 +1,5 @@
-# AI-assisted test development: ChatGPT (OpenAI) — synthetic preprocessing
-# and nested cross-validation checks.
+# Unit test cases selected by the author and coded with ChatGPT (OpenAI),
+# which also helped review and correct them.
 
 import sys
 import unittest

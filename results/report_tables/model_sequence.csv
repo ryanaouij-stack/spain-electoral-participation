@@ -1,0 +1,10 @@
+model,predictors,question
+Benchmark,None (training prevalence),Reference level
+A,"Age, education, income decile, employment status, place of residence, income non-reporting indicator",Do the five core characteristics discriminate?
+B,"A + gender, marital status, household size, born abroad, financial difficulty, region",Does a broader profile help?
+C1,B + age squared,Is the relationship with age non-linear?
+C2 / C3,C1 + age x residence / age x education,Does this relationship vary across groups?
+Tree,Socio-demographic predictors of B,Do non-linear rules capture more?
+D,Selected demographic specification (C1) + political interest + seven trust variables,What do attitudes add?
+D + missingness,D + indicators for missing trust answers,Is missingness informative?
+D-PCA,C1 + political interest + trust components,Can trust be summarised?

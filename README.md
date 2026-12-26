@@ -71,7 +71,7 @@ in the provided Nuvolos environment.
 
 Generated files include the analytical datasets, model
 comparisons, robustness results, eight report figures
-and fifteen report tables.
+and sixteen report tables.
 
 ## Reproducibility Verification
 
@@ -119,12 +119,5 @@ ChatGPT assisted in preparing this documentation.
 
 ## AI Assistance
 
-ChatGPT (OpenAI) assisted with code development, debugging,
-methodological clarification and documentation.
-
-Claude (Anthropic) assisted with methodological and code
-review, suggestions and independent verification.
-
-Code attributions are included in the relevant files.
-A detailed declaration of tools is provided in the
-research paper appendix.
+ChatGPT (OpenAI) and Claude (Anthropic) were used as assistants
+in this project. Their use is declared in Appendix A of the paper.

@@ -1,5 +1,6 @@
-# AI-assisted implementation: ChatGPT (OpenAI)
-# Drafting and refactoring of reusable preprocessing functions.
+# Reusable preprocessing and evaluation functions developed jointly with
+# ChatGPT (OpenAI) throughout the project, from the author's pipeline
+# design, and continuously reviewed and adapted by the author.
 
 
 from sklearn.compose import ColumnTransformer
@@ -492,3 +493,90 @@ def build_tree_preprocessor(features):
         sparse_threshold=0.0
     )
 
+
+# Shared evaluation functions, moved from Notebooks 04 and 05 so that
+# the same code is not repeated (Requirement 4.9).
+
+import numpy as np
+
+from sklearn.base import clone
+from sklearn.metrics import precision_recall_curve
+
+
+def corrected_standard_error(differences, validation_training_ratio):
+    """Corrected standard error of a mean paired difference across
+    repeated cross-validation folds (Nadeau and Bengio, 2003)."""
+
+    differences = pd.Series(differences, dtype=float)
+
+    return float(
+        differences.std(ddof=1)
+        * np.sqrt(
+            1 / len(differences)
+            + validation_training_ratio
+        )
+    )
+
+
+def fixed_parameter_oof_predictions(
+    pipeline,
+    parameters,
+    X,
+    y,
+    splits,
+    model_name
+):
+    """Out-of-fold probabilities with fixed hyperparameters
+    on repeated cross-validation splits."""
+
+    prediction_records = []
+
+    for fold_id, (train_idx, val_idx) in enumerate(
+        splits, start=1
+    ):
+
+        fixed_pipeline = clone(pipeline).set_params(
+            **parameters
+        )
+
+        fixed_pipeline.fit(
+            X.iloc[train_idx],
+            y.iloc[train_idx]
+        )
+
+        probabilities = fixed_pipeline.predict_proba(
+            X.iloc[val_idx]
+        )[:, 1]
+
+        prediction_records.append(pd.DataFrame({
+            "model": model_name,
+            "fold_id": fold_id,
+            "row_position": val_idx,
+            "actual": y.iloc[val_idx].to_numpy(),
+            "probability": probabilities
+        }))
+
+    return pd.concat(
+        prediction_records,
+        ignore_index=True
+    )
+
+
+def select_f1_threshold(y_true, probabilities):
+    """Probability threshold maximising F1 among the
+    observed precision-recall thresholds."""
+
+    precision, recall, thresholds = precision_recall_curve(
+        y_true, probabilities
+    )
+
+    f1_values = np.divide(
+        2 * precision[:-1] * recall[:-1],
+        precision[:-1] + recall[:-1],
+        out=np.zeros_like(thresholds),
+        where=(precision[:-1] + recall[:-1]) > 0
+    )
+
+    best_idx = np.argmax(f1_values)
+
+    return float(thresholds[best_idx])

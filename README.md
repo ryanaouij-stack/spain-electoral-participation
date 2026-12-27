@@ -17,6 +17,12 @@ by robustness checks and independent test evaluation.
 The analysis concerns predictive associations rather than
 causal effects.
 
+## Paper and Video
+
+- Paper: `paper.pdf`
+- Video presentation (15 min, YouTube): "Modelling Self-Reported Non-Voting in Spain's 2023 General Election, Final Project (Ryan Aouij)"
+  https://youtu.be/WeMz4mS0014
+
 ## Installation
 
 The project was developed and tested in Nuvolos using
@@ -76,19 +82,16 @@ and sixteen report tables.
 ## Reproducibility Verification
 
 The complete analysis was rerun from a fresh GitHub clone
-in Nuvolos on 24 December 2026.
+in Nuvolos on 26 December 2026, after the final code updates.
 
-All seven notebooks executed successfully. All fifteen
-report tables matched their reference values within numerical
-tolerances, and all fifteen expected graphical files
-were regenerated.
+In a newly created Python 3.12.12 virtual environment, with
+dependencies installed from requirements.txt and an isolated
+Jupyter kernel, all six unit tests passed and all seven
+notebooks executed successfully in about seven minutes.
 
-The procedure was repeated successfully in a newly created
-Python 3.12.12 virtual environment, with dependencies installed
-from requirements.txt and an isolated Jupyter kernel.
-All six unit tests also passed, and pip check reported no
-dependency conflicts. Numerical agreement was verified using
-relative and absolute tolerances of 1e-8 and 1e-10.
+All sixteen report tables matched their reference values
+within relative and absolute tolerances of 1e-8 and 1e-10,
+and all report figures were regenerated.
 
 ## Unit Tests
 
@@ -115,7 +118,6 @@ in `data/README.md`.
 
 Variable selection decisions are documented in
 `data/documentation/feature_decisions.csv`.
-ChatGPT assisted in preparing this documentation.
 
 ## AI Assistance
 
